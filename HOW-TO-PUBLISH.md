@@ -31,6 +31,9 @@ A different `--branch` makes a preview deploy, not a live one.
 
 Never create a new Pages project, and never change domains or DNS.
 
+**Never delete `site/googled92773072ba07d8b.html`.** It proves to Google Search Console that we own
+www.ebbtech.co. Do not edit or rename it either. If it is removed, Search Console loses verification.
+
 ## 5. Confirm
 Open https://www.ebbtech.co/, /support.html and /privacy.html (hard refresh) and check the changes are there.
 Cloudflare redirects /support.html to /support and /privacy.html to /privacy; that is normal, and both addresses work.
